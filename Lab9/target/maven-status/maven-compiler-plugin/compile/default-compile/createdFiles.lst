@@ -1,0 +1,17 @@
+task1\DecomposedCounter.class
+task4\Pipeline$Request.class
+task1\Counter.class
+task2\FlagWorker.class
+task6\Course$EnrollmentResult.class
+task6\CoarseLockCourse.class
+task1\UnsafeCounter.class
+task2\FlagWorker$Broken.class
+task3\SessionRegistry$Session.class
+task6\Course.class
+task4\Pipeline.class
+task5\SteppedCounter.class
+task4\Pipeline$Result.class
+task3\SessionRegistry.class
+task6\ConcurrentCourse.class
+task1\SyncCounter.class
+task6\AtomicCourse.class
